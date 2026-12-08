@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Etkinlikler ve Duyurular — Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="KTÜ Aralık etkinlik tarifesi, tek tıkla takvime ekleme ve güncel resmî duyurular.">
+  <meta name="theme-color" content="#07192d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading" data-page="etkinlikler">
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <div data-component="header"></div>
+
+  <main id="icerik">
+    <section class="page-hero" data-page-hero data-dark-hero>
+      <div class="page-hero__bg"><img src="assets/img/haber-tribosurf.jpg" alt=""></div>
+      <div class="page-hero__in">
+        <p class="page-hero__crumbs mono"><a href="index.html">Ana Sayfa</a><span aria-hidden="true">/</span><span>Etkinlikler</span></p>
+        <h1 class="page-hero__title">
+          <span class="mask"><span>Aralık <em>tarifesi</em></span></span>
+          <span class="mask"><span>ve duyurular</span></span>
+        </h1>
+        <div class="page-hero__foot">
+          <p class="page-hero__lead">Konferanslar, canlı yayınlar, eğitim serileri ve üniversite geneli resmî duyurular. Dilediğiniz etkinliği tek tıkla takviminize ekleyin.</p>
+          <ul class="page-hero__meta">
+            <li><strong>9</strong><span>Etkinlik</span></li>
+            <li><strong>10</strong><span>Güncel Duyuru</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="Sayfa içi bağlantılar">
+      <div class="wrap subnav__in">
+        <a href="#takvim">Etkinlik Tarifesi</a>
+        <a href="#duyurular">Resmî Duyurular</a>
+      </div>
+    </nav>
+
+    <!-- Etkinlik Tarifesi -->
+    <section class="events" id="takvim">
+      <div class="wrap">
+        <header class="sec-bar">
+          <div>
+            <p class="sec-kicker mono">Aralık 2026</p>
+            <h2 class="display-md" data-reveal>Yaklaşan <em>etkinlikler</em></h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Etkinlik türleri" data-event-filters>
+            <button role="tab" aria-selected="true" data-type="all">Tümü</button>
+            <button role="tab" aria-selected="false" data-type="yayin">Radyo/TV</button>
+            <button role="tab" aria-selected="false" data-type="konferans">Konferans</button>
+            <button role="tab" aria-selected="false" data-type="egitim">Eğitim</button>
+          </div>
+        </header>
+
+        <div class="board" role="table" aria-label="Yaklaşan etkinlikler">
+          <div class="board__head mono" role="row">
+            <span role="columnheader">Tarih</span>
+            <span role="columnheader">Saat</span>
+            <span role="columnheader">Etkinlik</span>
+            <span role="columnheader">Yer</span>
+            <span role="columnheader">Durum / Takvim</span>
+          </div>
+          <div data-board></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Duyurular -->
+    <section class="sec sec--alt" id="duyurular">
+      <div class="wrap">
+        <header class="sec-bar">
+          <div>
+            <p class="sec-kicker mono">Kurumsal Panosu</p>
+            <h2 class="display-md" data-reveal>Resmî <em>duyurular</em></h2>
+          </div>
+          <a href="https://www.ktu.edu.tr/tr/duyurular" target="_blank" rel="noopener" class="link-line">Tüm duyurular ↗</a>
+        </header>
+
+        <div class="notices notices--wide" data-reveal>
+          <ul class="notices__list" data-notices></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-component="footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

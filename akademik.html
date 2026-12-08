@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akademik — Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="KTÜ akademik birimleri: 12 fakülte, 7 enstitü, 9 yüksekokul ve yerleşke haritası.">
+  <meta name="theme-color" content="#07192d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading" data-page="akademik">
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <div data-component="header"></div>
+
+  <main id="icerik">
+    <section class="page-hero" data-page-hero data-dark-hero>
+      <div class="page-hero__bg"><img src="assets/img/haber-lab.jpg" alt=""></div>
+      <div class="page-hero__in">
+        <p class="page-hero__crumbs mono"><a href="index.html">Ana Sayfa</a><span aria-hidden="true">/</span><span>Akademik</span></p>
+        <h1 class="page-hero__title">
+          <span class="mask"><span>Kıyı boyunca</span></span>
+          <span class="mask"><span><em>akademik</em> yapı</span></span>
+        </h1>
+        <div class="page-hero__foot">
+          <p class="page-hero__lead">Mühendislikten tıbba, mimarlıktan deniz bilimlerine: Kanuni Kampüsü’nden Of’a ve Çaykara’ya uzanan çok disiplinli eğitim ağı.</p>
+          <ul class="page-hero__meta">
+            <li><strong>12</strong><span>Fakülte</span></li>
+            <li><strong>7</strong><span>Enstitü</span></li>
+            <li><strong>264</strong><span>Aktif Program</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="Sayfa içi bağlantılar">
+      <div class="wrap subnav__in">
+        <a href="#birimler">Fakülteler ve Yerleşkeler</a>
+        <a href="#bolumler">Rektörlüğe Bağlı Bölümler</a>
+        <a href="#kaynaklar">Eğitim Kaynakları</a>
+      </div>
+    </nav>
+
+    <!-- Birimler + Canlı Harita -->
+    <section class="academic" id="birimler">
+      <div class="wrap">
+        <header class="sec-bar">
+          <div>
+            <p class="sec-kicker mono">Akademik Birimler</p>
+            <h2 class="display-md" data-reveal>Birimleri <em>keşfedin</em></h2>
+            <p class="lead-p">Bir birimi arayın veya üzerine gelin; yerleşkesini Doğu Karadeniz kıyı haritasında anında görün.</p>
+          </div>
+          <div class="unit-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" placeholder="Fakülte, enstitü veya MYO ara..." data-unit-search aria-label="Akademik birim ara">
+          </div>
+        </header>
+
+        <div class="academic__grid">
+          <div class="units">
+            <div class="tabs" role="tablist" aria-label="Akademik birim türleri">
+              <button role="tab" aria-selected="true" data-tab="fakulte">Fakülteler <sup>12</sup></button>
+              <button role="tab" aria-selected="false" data-tab="enstitu">Enstitüler <sup>7</sup></button>
+              <button role="tab" aria-selected="false" data-tab="myo">Yüksekokullar <sup>9</sup></button>
+            </div>
+            <ol class="units__list" data-units></ol>
+          </div>
+
+          <div class="map-card">
+            <div class="map-card__head mono">
+              <span>Doğu Karadeniz Yerleşke Ağı</span>
+              <span>41.00° K · 39.71° D</span>
+            </div>
+            <svg viewBox="0 0 800 410" class="map__svg" aria-hidden="true">
+              <defs>
+                <pattern id="seaLines" width="16" height="8" patternUnits="userSpaceOnUse">
+                  <path d="M0 4 Q4 1.5 8 4 T16 4" fill="none" stroke="currentColor" stroke-width=".65"/>
+                </pattern>
+                <clipPath id="seaClip">
+                  <path d="M0 0 H800 V168 C770 166 760 160 738 160 C700 162 680 182 640 184 C610 186 600 192 590 188 C570 178 560 164 540 162 C500 158 470 154 432 152 C400 151 380 150 360 148 C330 140 310 126 290 120 C270 114 255 108 240 106 C180 98 120 90 0 84 Z"/>
+                </clipPath>
+              </defs>
+              <g class="map__sea" clip-path="url(#seaClip)">
+                <rect width="800" height="210" fill="url(#seaLines)" class="map__sea-lines"/>
+              </g>
+              <path class="map__coast" d="M0 84 C120 90 180 98 240 106 C255 108 270 114 290 120 C310 126 330 140 360 148 C380 150 400 151 432 152 C470 154 500 158 540 162 C560 164 570 178 590 188 C600 192 610 186 640 184 C680 182 700 162 738 160 C760 160 770 166 800 168"/>
+              <g class="map__contours">
+                <path d="M30 240 C100 214 200 200 290 226 C350 244 420 250 500 236 C590 220 680 228 790 268"/>
+                <path d="M60 300 C120 250 220 240 300 270 C360 292 420 300 500 280 C580 260 660 270 760 320"/>
+                <path d="M90 345 C150 305 230 295 300 315 C370 335 430 340 510 322 C590 305 660 315 740 355"/>
+              </g>
+              <text x="36" y="42" class="map__sea-label">K A R A D E N İ Z</text>
+              <g class="map__compass" transform="translate(752 44)"><circle r="15"/><path d="M0 -11 L3.5 0 L0 11 L-3.5 0 Z"/><text y="-19">K</text></g>
+              <g data-place="kanuni" class="pin pin--main" transform="translate(262 128)"><circle r="22" class="pin__pulse"/><circle r="6" class="pin__dot"/><text x="12" y="28">Kanuni Kampüsü</text></g>
+              <g data-place="trabzon" class="pin" transform="translate(222 120)"><circle r="16" class="pin__pulse"/><circle r="4.5" class="pin__dot"/><text x="-10" y="-14" text-anchor="end">Trabzon</text></g>
+              <g data-place="macka" class="pin" transform="translate(150 282)"><circle r="16" class="pin__pulse"/><circle r="4.5" class="pin__dot"/><text x="10" y="4">Maçka</text></g>
+              <g data-place="arsin" class="pin" transform="translate(430 170)"><circle r="16" class="pin__pulse"/><circle r="4.5" class="pin__dot"/><text x="0" y="22" text-anchor="middle">Arsin</text></g>
+              <g data-place="arakli" class="pin" transform="translate(540 180)"><circle r="16" class="pin__pulse"/><circle r="4.5" class="pin__dot"/><text x="0" y="22" text-anchor="middle">Araklı</text></g>
+              <g data-place="surmene" class="pin" transform="translate(600 206)"><circle r="16" class="pin__pulse"/><circle r="4.5" class="pin__dot"/><text x="0" y="24" text-anchor="middle">Sürmene · Çamburnu</text></g>
+              <g data-place="of" class="pin" transform="translate(735 178)"><circle r="16" class="pin__pulse"/><circle r="4.5" class="pin__dot"/><text x="0" y="22" text-anchor="middle">Of</text></g>
+              <g data-place="caykara" class="pin" transform="translate(705 330)"><circle r="16" class="pin__pulse"/><circle r="4.5" class="pin__dot"/><text x="0" y="22" text-anchor="middle">Çaykara</text></g>
+            </svg>
+            <div class="map-card__foot">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="mono" data-readout>Kanuni Kampüsü · Ortahisar, Trabzon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rektörlüğe Bağlı Bölümler -->
+    <section class="sec" id="bolumler">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-kicker mono">Ortak Dersler</p>
+          <h2 class="display-md" data-reveal>Rektörlüğe bağlı <em>bölümler</em></h2>
+        </header>
+        <ul class="dept-list" data-reveal-stagger>
+          <li><a href="https://www.ktu.edu.tr/inktar" target="_blank" rel="noopener">Atatürk İlkeleri ve İnkılap Tarihi Bölümü</a> <span>Kanuni</span></li>
+          <li><a href="https://www.ktu.edu.tr/bedenegitimi" target="_blank" rel="noopener">Beden Eğitimi Bölümü</a> <span>Kanuni</span></li>
+          <li><a href="https://www.ktu.edu.tr/guzelsanatlar" target="_blank" rel="noopener">Güzel Sanatlar Bölümü</a> <span>Kanuni</span></li>
+          <li><a href="https://www.ktu.edu.tr/turkdili" target="_blank" rel="noopener">Türk Dili Bölümü</a> <span>Kanuni</span></li>
+          <li><a href="https://www.ktu.edu.tr/ydyo" target="_blank" rel="noopener">Yabancı Diller Bölümü</a> <span>Kanuni</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Eğitim Kaynakları -->
+    <section class="sec sec--dark" id="kaynaklar">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-kicker mono">Eğitim ve Öğretim</p>
+          <h2 class="display-md" data-reveal>Akademik <em>kaynaklar</em></h2>
+        </header>
+        <div class="link-grid" data-reveal-stagger>
+          <a href="https://www.ktu.edu.tr/oidb/akademiktakvim" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Takvim</span><span class="link-card__arrow">↗</span></span><span><h3>Akademik Takvim</h3><p>Güz, bahar ve yaz dönemi tarihleri.</p></span></a>
+          <a href="https://www.ktu.edu.tr/tr/katalog" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Müfredat</span><span class="link-card__arrow">↗</span></span><span><h3>AKTS Ders Bilgi Paketi</h3><p>Tüm programların ders içerikleri ve kredileri.</p></span></a>
+          <a href="https://www.ktu.edu.tr/uzem" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Dijital</span><span class="link-card__arrow">↗</span></span><span><h3>Uzaktan Eğitim (UZEM)</h3><p>Çevrim içi dersler ve sınav altyapısı.</p></span></a>
+          <a href="https://www.ktu.edu.tr/library" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">1,57 Milyon</span><span class="link-card__arrow">↗</span></span><span><h3>Merkez Kütüphane</h3><p>Basılı koleksiyon ve uluslararası veri tabanları.</p></span></a>
+          <a href="https://www.ktu.edu.tr/sem" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Yaşam Boyu</span><span class="link-card__arrow">↗</span></span><span><h3>Sürekli Eğitim (KTÜSEM)</h3><p>Sertifika programları ve mesleki eğitimler.</p></span></a>
+          <a href="https://www.ktu.edu.tr/omer" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Destek</span><span class="link-card__arrow">↗</span></span><span><h3>Öğretme ve Öğrenme Merkezi</h3><p>Eğitimde kalite ve akademik yazma desteği.</p></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-component="footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

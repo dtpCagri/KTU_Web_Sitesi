@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haberler — Karadeniz Teknik Üniversitesi</title>
+  <meta name="description" content="Karadeniz Teknik Üniversitesi güncel haberler, bilimsel başarılar, uluslararası etkinlikler ve kampüs gündemi.">
+  <meta name="theme-color" content="#07192d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading" data-page="haberler">
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <div data-component="header"></div>
+
+  <main id="icerik">
+    <section class="page-hero" data-page-hero data-dark-hero>
+      <div class="page-hero__bg"><img src="assets/img/haber-mimarlik.jpg" alt=""></div>
+      <div class="page-hero__in">
+        <p class="page-hero__crumbs mono"><a href="index.html">Ana Sayfa</a><span aria-hidden="true">/</span><span>Haberler</span></p>
+        <h1 class="page-hero__title">
+          <span class="mask"><span>Kampüsten</span></span>
+          <span class="mask"><span><em>güncel</em> haberler</span></span>
+        </h1>
+        <div class="page-hero__foot">
+          <p class="page-hero__lead">Ar-Ge projeleri, uluslararası iş birlikleri, öğrenci başarıları ve sempozyumlar. Bir habere tıklayın, sağdan açılan okuma panelinde inceleyin.</p>
+          <ul class="page-hero__meta">
+            <li><strong>14</strong><span>Öne Çıkan Haber</span></li>
+            <li><strong>106.</strong><span>KTÜ Haber Sayısı</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="wrap">
+        <header class="sec-bar">
+          <div>
+            <p class="sec-kicker mono">Arşiv · Ekim – Aralık 2026</p>
+            <h2 class="display-md" data-reveal>Tüm <em>hikâyeler</em></h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Haber kategorileri" data-news-filters>
+            <button role="tab" aria-selected="true" data-cat="all">Tümü</button>
+            <button role="tab" aria-selected="false" data-cat="arastirma">Araştırma</button>
+            <button role="tab" aria-selected="false" data-cat="uluslararasi">Uluslararası</button>
+            <button role="tab" aria-selected="false" data-cat="kampus">Kampüs</button>
+          </div>
+        </header>
+
+        <div class="news-grid" data-news-grid></div>
+
+        <div class="news-footer">
+          <a href="https://www.ktu.edu.tr/tr/haberler" target="_blank" rel="noopener" class="link-line">
+            Tüm arşiv ktu.edu.tr üzerinde <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--alt">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-kicker mono">Kurumsal İletişim</p>
+          <h2 class="display-md" data-reveal>Yayınlar ve <em>medya</em></h2>
+        </header>
+        <div class="link-grid" data-reveal-stagger>
+          <a href="https://www.ktu.edu.tr/ktuhaber/haber/ktu-haber-106-sayisi-yayinlandi-aE" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Gazete</span><span class="link-card__arrow">↗</span></span><span><h3>KTÜ Haber 106. Sayı</h3><p>Üniversitenin süreli kurumsal gazetesi.</p></span></a>
+          <a href="https://www.ktu.edu.tr/kik" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Yayın</span><span class="link-card__arrow">↗</span></span><span><h3>KTÜ Radyo / TV</h3><p>Canlı akademik söyleşiler ve kampüs yayınları.</p></span></a>
+          <a href="https://www.ktu.edu.tr/tr/basindaktu" target="_blank" rel="noopener" class="link-card"><span class="link-card__top"><span class="mono">Basın</span><span class="link-card__arrow">↗</span></span><span><h3>Basında KTÜ</h3><p>Ulusal ve uluslararası medyada üniversitemiz.</p></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-component="footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
